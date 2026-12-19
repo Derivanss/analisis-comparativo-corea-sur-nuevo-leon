@@ -182,7 +182,7 @@ Con el fin de interpretar los resultados de forma responsable, se establecen las
 
 ## Referencias y licencia
 
-- Sathishkumar, V. E., Shin, C., y Cho, Y. (2021). *Steel Industry Energy Consumption* [Conjunto de datos]. UCI Machine Learning Repository. Licencia CC BY 4.0.
+- Sathishkumar, V. E., Shin, C., y Cho, Y. (2021). *Steel Industry Energy Consumption* **https://archive.ics.uci.edu/dataset/851/steel+industry+energy+consumption**. UCI Machine Learning Repository. Licencia CC BY 4.0.
 - Organización Mundial de la Salud. *Guías de calidad del aire de la OMS* (valor guía de PM2.5 en 24 horas: 15 µg/m³).
 - Gobierno del Estado de Nuevo León. *Programa estatal de calidad del aire*. **https://nl.gob.mx/es**.
 - Sistema Integral de Monitoreo Ambiental de Nuevo León (SIMA). **https://aire.nl.gob.mx/**.
