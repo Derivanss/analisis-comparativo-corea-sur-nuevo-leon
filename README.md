@@ -174,9 +174,9 @@ Con el fin de interpretar los resultados de forma responsable, se establecen las
 
 | Nombre | Rol |
 |---|---|
-| `[Nombre]` | `[Rol]` |
-| `[Nombre]` | `[Rol]` |
-| `[Nombre]` | `[Rol]` |
+| `Sebastián Hernández Rodríguez` | `Miembro` |
+| `Derian Villarreal Salinas` | `Miembro` |
+| `Jose Julio Galán Garzafox` | `Miembro` |
 
 **Curso:** `[Nombre del curso]` · **Institución:** `[Institución]` · **Periodo:** `[Periodo]`
 
